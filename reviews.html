@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Bites</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body style="position: relative; min-height: 100vh; margin: 0;">
+<div style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -2; background: url('hot-dog-with-mustard-ketchup-onions_841543-31774.avif') center center/cover no-repeat;"></div>
+<div style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1; background: rgba(242,244,243,0.85);"></div>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li>
+          <img src="burger.png" alt="Big Bites Logo" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 12px;">
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Big Bites</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="chinese.html">Chinese Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="italian.html">Italian Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="lebanese.html">Lebanese Menu</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="reviews.html">Reviews</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="events.html">Events</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="events-main">
+  <h1>Customer Reviews</h1>
+  <section class="event-section" style="margin-bottom: 48px;">
+    <h2>Welcome to Our Reviews</h2>
+    <p>We value every guest’s feedback! Read what our customers have to say and meet the team that makes Big Bites special.</p>
+  </section>
+  <section class="event-section" style="margin-bottom: 48px; display: flex; align-items: center; gap: 40px;">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=facearea&w=300&q=80" alt="Big Bites Team" style="border-radius: 24px; width: 180px; height: 180px; object-fit: cover; box-shadow: 0 4px 16px #A9927D33;">
+    <div>
+      <h2>Meet Our Team</h2>
+      <p>Our passionate chefs and friendly staff are dedicated to making your dining experience unforgettable. From the kitchen to your table, we put our hearts into every meal.</p>
+    </div>
+  </section>
+  <section class="event-section" style="margin-bottom: 48px; display: flex; align-items: center; gap: 40px;">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=300&q=80" alt="Big Bites Restaurant" style="border-radius: 24px; width: 180px; height: 180px; object-fit: cover; box-shadow: 0 4px 16px #A9927D33;">
+    <div>
+      <h2>Our Restaurant</h2>
+      <p>Enjoy a cozy atmosphere, delicious food, and great company at Big Bites. We’re proud to be your favorite spot in Food City!</p>
+    </div>
+  </section>
+  <div style="display: flex; gap: 40px; margin-bottom: 40px;">
+    <button onclick="addReview()" style="color: #49111C; background-color: #F2F4F3; border-radius: 30px; box-shadow: 0 4px 8px rgba(0,0,0,0.4); border-style: none; padding: 24px 48px; font-size: 36px; margin-top: 30px;">Leave Review</button>
+    <button onclick="clearReviews()" style="color: #49111C; background-color: #F2F4F3; border-radius: 30px; box-shadow: 0 4px 8px rgba(0,0,0,0.4); border-style: none; padding: 24px 48px; font-size: 36px; margin-top: 30px;">Clear Reviews</button>
+  </div>
+  <div id="reviews" class="reviews"></div>
+  <section class="event-section">
+    <h2>John Doe</h2>
+    <p>"The food was amazing! I loved the variety of dishes and the flavors were incredible. Highly recommend!"</p>
+  </section>
+  <section class="event-section">
+    <h2>Jane Smith</h2>
+    <p>"A fantastic dining experience! The ambiance was perfect and the service was top-notch. Will definitely be coming back!"</p>
+  </section>
+  <section class="event-section">
+    <h2>Emily Johnson</h2>
+    <p>"I had a great time at Big Bites. The menu had something for everyone and the staff was very friendly. A must-visit restaurant!"</p>
+  </section>
+  <section class="event-section">
+    <h2>Michael Brown</h2>
+    <p>"The food was delicious and the presentation was beautiful. I especially enjoyed the desserts. Can't wait to try more dishes!"</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-content">
+    <span style="font-size: 32px; color: #49111C;">&copy; 2026 Big Bites Restaurant. All rights reserved.</span>
+    <span style="font-size: 24px; color: #A9927D; margin-left: 40px;">123 Main Street, Food City | (123) 456-7890 | info@bigbites.com</span>
+  </div>
+</footer>
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Bites</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li>
+          <img src="burger.png" alt="Big Bites Logo" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 12px;">
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Big Bites</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="chinese.html">Chinese Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="italian.html">Italian Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="lebanese.html">Lebanese Menu</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="reviews.html">Reviews</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="events.html">Events</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <main class="menu-main">
+    <h1 class="menu-title">Chinese Menu</h1>
+    <section class="menu-section">
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/OIP.8Xp-q_pK4oTKHLX8mThsiwHaLH?w=198&h=297&c=7&r=0&o=7&pid=1.7&rm=3" alt="Kung Pao Chicken" class="menu-img">
+        <div>
+          <h2>Kung Pao Chicken</h2>
+          <p>Spicy stir-fried chicken with peanuts, vegetables, and chili peppers.</p>
+          <span class="menu-price">$12.99</span>
+          <button class="add-to-cart" onclick="addToCart('Kung Pao Chicken', 12.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.PMWLpiNyTmAlE_wp5rMg_wHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sweet and Sour Pork" class="menu-img">
+        <div>
+          <h2>Sweet and Sour Pork</h2>
+          <p>Crispy pork in a tangy sweet and sour sauce with pineapple and peppers.</p>
+          <span class="menu-price">$11.49</span>
+          <button class="add-to-cart" onclick="addToCart('Sweet and Sour Pork', 11.49)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://d1mxd7n691o8sz.cloudfront.net/static/recipe/recipe/2023-12/Vegetable-Spring-Rolls-2-1-906001560ca545c8bc72baf473f230b4_thumbnail_170.jpeg" alt="Vegetable Spring Rolls" class="menu-img">
+        <div>
+          <h2>Vegetable Spring Rolls</h2>
+          <p>Golden fried rolls stuffed with fresh vegetables and served with dipping sauce.</p>
+          <span class="menu-price">$6.99</span>
+          <button class="add-to-cart" onclick="addToCart('Vegetable Spring Rolls', 6.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://www.thebewitchinkitchen.com/wp-content/uploads/2023/04/beef-chow-mein-scaled.jpg" alt="Beef Chow Mein" class="menu-img">
+        <div>
+          <h2>Beef Chow Mein</h2>
+          <p>Stir-fried noodles with beef, vegetables, and savory sauce.</p>
+          <span class="menu-price">$13.49</span>
+          <button class="add-to-cart" onclick="addToCart('Beef Chow Mein', 13.49)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/originals/79/91/34/79913444d7d8b10342f8691e2ef723b2.webp" alt="Mapo Tofu" class="menu-img">
+        <div>
+          <h2>Mapo Tofu</h2>
+          <p>Silky tofu in a spicy Sichuan sauce with ground pork and green onions.</p>
+          <span class="menu-price">$10.99</span>
+          <button class="add-to-cart" onclick="addToCart('Mapo Tofu', 10.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.E2pQUOup_EmZVUKRcTYqygHaHZ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="General Tso's Chicken" class="menu-img">
+        <div>
+          <h2>General Tso's Chicken</h2>
+          <p>Crispy chicken tossed in a sweet and spicy sauce with broccoli.</p>
+          <span class="menu-price">$12.49</span>
+          <button class="add-to-cart" onclick="addToCart('General Tso\'s Chicken', 12.49)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://takestwoeggs.com/wp-content/uploads/2023/03/Egg-Fried-Rice-Takestwoeggs-Final-Photography-sq.jpg" alt="Egg Fried Rice" class="menu-img">
+        <div>
+          <h2>Egg Fried Rice</h2>
+          <p>Classic fried rice with eggs, peas, carrots, and green onions.</p>
+          <span class="menu-price">$8.99</span>
+          <button class="add-to-cart" onclick="addToCart('Egg Fried Rice', 8.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://takestwoeggs.com/wp-content/uploads/2024/02/Hot-and-Sour-Soup-Takestwoeggs-1.jpg" alt="Hot and Sour Soup" class="menu-img">
+        <div>
+          <h2>Hot and Sour Soup</h2>
+          <p>Spicy and tangy soup with tofu, mushrooms, and bamboo shoots.</p>
+          <span class="menu-price">$7.49</span>
+          <button class="add-to-cart" onclick="addToCart('Hot and Sour Soup', 7.49)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.c_rL-jz06buf4UEUF9IZzgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Peking Duck" class="menu-img">
+        <div>
+          <h2>Peking Duck</h2>
+          <p>Roast duck with crispy skin, served with pancakes and hoisin sauce.</p>
+          <span class="menu-price">$18.99</span>
+          <button class="add-to-cart" onclick="addToCart('Peking Duck', 18.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://img.freepik.com/premium-photo/assorted-dim-sum-platter_694697-636.jpg?w=2000" alt="Dim Sum Platter" class="menu-img">
+        <div>
+          <h2>Dim Sum Platter</h2>
+          <p>Assorted steamed dumplings, buns, and rolls served with dipping sauces.</p>
+          <span class="menu-price">$15.49</span>
+          <button class="add-to-cart" onclick="addToCart('Dim Sum Platter', 15.49)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://www.dinneratthezoo.com/wp-content/uploads/2020/06/szechuan-beef-4.jpg" alt="Szechuan Beef" class="menu-img">
+        <div>
+          <h2>Szechuan Beef</h2>
+          <p>Spicy stir-fried beef with bell peppers, onions, and Szechuan sauce.</p>
+          <span class="menu-price">$13.99</span>
+          <button class="add-to-cart" onclick="addToCart('Szechuan Beef', 13.99)">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+    <aside class="cart-container">
+      <h2>Your Cart</h2>
+      <ul id="cart-list"></ul>
+      <div id="total"></div>
+      <button id="clear-cart" onclick="clearCart()">Clear Cart</button>
+    </aside>
+  </main>
+<footer class="site-footer">
+  <div class="footer-content">
+    <span style="font-size: 32px; color: #49111C;">&copy; 2026 Big Bites Restaurant. All rights reserved.</span>
+    <span style="font-size: 24px; color: #A9927D; margin-left: 40px;">123 Main Street, Food City | (123) 456-7890 | info@bigbites.com</span>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>

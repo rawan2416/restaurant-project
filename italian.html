@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Bites</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li>
+          <img src="burger.png" alt="Big Bites Logo" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 12px;">
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Big Bites</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="chinese.html">Chinese Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="italian.html">Italian Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="lebanese.html">Lebanese Menu</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="reviews.html">Reviews</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="events.html">Events</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <main class="menu-main">
+    <h1 class="menu-title">Italian Menu</h1>
+    <section class="menu-section">
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/R.76289be96dd72dd65c7f632639992af6?rik=qiqBYNLukY9XGw&pid=ImgRaw&r=0" alt="Margherita Pizza" class="menu-img">
+        <div>
+          <h2>Margherita Pizza</h2>
+          <p>Classic pizza with tomato sauce, mozzarella, and fresh basil.</p>
+          <span class="menu-price">$13.99</span>
+          <button class="add-to-cart" onclick="addToCart('Margherita Pizza', 13.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://bellyfull.net/wp-content/uploads/2023/02/Spaghetti-Carbonara-blog-1.jpg" alt="Spaghetti Carbonara" class="menu-img">
+        <div>
+          <h2>Spaghetti Carbonara</h2>
+          <p>Spaghetti tossed with pancetta, eggs, Parmesan, and black pepper.</p>
+          <span class="menu-price">$14.49</span>
+          <button class="add-to-cart" onclick="addToCart('Spaghetti Carbonara', 14.49)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/OIP.Cx-k7bLu0ZZAgorjLaf7pQHaE8?w=282&h=188&c=7&r=0&o=7&pid=1.7&rm=3" alt="Tiramisu" class="menu-img">
+        <div>
+          <h2>Tiramisu</h2>
+          <p>Classic Italian dessert with coffee-soaked ladyfingers and mascarpone cream.</p>
+          <span class="menu-price">$7.99</span>
+          <button class="add-to-cart" onclick="addToCart('Tiramisu', 7.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/OIP.oS13JlrRbzfM3wQGuS9BkwHaE8?w=269&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Lasagna" class="menu-img">
+        <div>
+          <h2>Lasagna</h2>
+          <p>Layers of pasta, meat sauce, béchamel, and cheese baked to perfection.</p>
+          <span class="menu-price">$15.99</span>
+          <button class="add-to-cart" onclick="addToCart('Lasagna', 15.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/OIP.jQBXKKDSm7-SbkvMb-UpLwHaHa?w=178&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Risotto ai Funghi" class="menu-img">
+        <div>
+          <h2>Risotto ai Funghi</h2>
+          <p>Creamy risotto with wild mushrooms and Parmesan cheese.</p>
+          <span class="menu-price">$13.49</span>
+          <button class="add-to-cart" onclick="addToCart('Risotto ai Funghi', 13.49)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/OIP.HQNP54WfrFsMESBWM9uz9gHaLH?w=198&h=297&c=7&r=0&o=7&pid=1.7&rm=3" alt="Bruschetta" class="menu-img">
+        <div>
+          <h2>Bruschetta</h2>
+          <p>Grilled bread topped with tomatoes, garlic, basil, and olive oil.</p>
+          <span class="menu-price">$8.49</span>
+          <button class="add-to-cart" onclick="addToCart('Bruschetta', 8.49)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.V-miMKtMq10WUAiusSLoRAHaIj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Fettuccine Alfredo" class="menu-img">
+        <div>
+          <h2>Fettuccine Alfredo</h2>
+          <p>Fettuccine pasta tossed in a creamy Parmesan sauce.</p>
+          <span class="menu-price">$13.99</span>
+          <button class="add-to-cart" onclick="addToCart('Fettuccine Alfredo', 13.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/OIP.M73_DLR1jfB6Wkou_B8gkQHaLH?w=198&h=297&c=7&r=0&o=7&pid=1.7&rm=3" alt="Caprese Salad" class="menu-img">
+        <div>
+          <h2>Caprese Salad</h2>
+          <p>Fresh mozzarella, tomatoes, basil, olive oil, and balsamic glaze.</p>
+          <span class="menu-price">$9.49</span>
+          <button class="add-to-cart" onclick="addToCart('Caprese Salad', 9.49)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/OIP.aspX9DPW86VhwJQJFyDRzQHaE7?w=256&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Pollo alla Parmigiana" class="menu-img">
+        <div>
+          <h2>Pollo alla Parmigiana</h2>
+          <p>Breaded chicken breast baked with tomato sauce and mozzarella.</p>
+          <span class="menu-price">$14.99</span>
+          <button class="add-to-cart" onclick="addToCart('Pollo alla Parmigiana', 14.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/OIP.qdshn5cjXWg2Py_6S2K7iAHaLH?w=132&h=198&c=7&r=0&o=7&pid=1.7&rm=3" alt="Gnocchi Sorrentina" class="menu-img">
+        <div>
+          <h2>Gnocchi Sorrentina</h2>
+          <p>Potato gnocchi baked with tomato sauce and mozzarella cheese.</p>
+          <span class="menu-price">$12.99</span>
+          <button class="add-to-cart" onclick="addToCart('Gnocchi Sorrentina', 12.99)">Add to Cart</button>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="https://th.bing.com/th/id/OIP.oKVzLCxC0A10eRBQH0BURQHaJQ?w=145&h=182&c=7&r=0&o=7&pid=1.7&rm=3" alt="Panna Cotta" class="menu-img">
+        <div>
+          <h2>Panna Cotta</h2>
+          <p>Silky Italian dessert topped with berry sauce.</p>
+          <span class="menu-price">$6.99</span>
+          <button class="add-to-cart" onclick="addToCart('Panna Cotta', 6.99)">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+    <aside class="cart-container">
+      <h2>Your Cart</h2>
+      <ul id="cart-list"></ul>
+      <div id="total"></div>
+      <button id="clear-cart" onclick="clearCart()">Clear Cart</button>
+    </aside>
+  </main>
+<footer class="site-footer">
+  <div class="footer-content">
+    <span style="font-size: 32px; color: #49111C;">&copy; 2026 Big Bites Restaurant. All rights reserved.</span>
+    <span style="font-size: 24px; color: #A9927D; margin-left: 40px;">123 Main Street, Food City | (123) 456-7890 | info@bigbites.com</span>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>

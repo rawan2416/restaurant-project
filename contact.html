@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Bites</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body style="position: relative; min-height: 100vh; margin: 0;">
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li>
+          <img src="burger.png" alt="Big Bites Logo" style="width: 50px; height: 50px; border-radius: 50%; margin-right: 12px;">
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Big Bites</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="chinese.html">Chinese Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="italian.html">Italian Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="lebanese.html">Lebanese Menu</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="reviews.html">Reviews</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="events.html">Events</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -2; background: url('hot-dog-with-mustard-ketchup-onions_841543-31774.avif') center center/cover no-repeat;"></div>
+<div style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1; background: rgba(242,244,243,0.85);"></div>
+<main style="max-width: 1400px; width: 96vw; margin: 40px auto; background: transparent; border-radius: 40px; box-shadow: 0 8px 32px #0A0908; padding: 100px 0; display: flex; flex-direction: column; align-items: center;">
+  <h1 style="color: #49111C; font-size: 20px; text-align: center; margin-bottom: 60px; letter-spacing: 2px;">Contact Us</h1>
+  <section class="event-section" style="margin-bottom: 48px;">
+    <h2>Find Us</h2>
+    <iframe src="https://www.google.com/maps?q=123+Main+Street,+Food+City&output=embed" width="100%" height="350" style="border:0; border-radius: 24px; box-shadow: 0 4px 16px #A9927D33; margin-bottom: 24px;"></iframe>
+    <p>We are located in the heart of Food City. Visit us for a memorable dining experience!</p>
+  </section>
+  <section class="event-section" style="margin-bottom: 48px;">
+    <h2>Meet Our Team</h2>
+    <div style="display: flex; align-items: center; gap: 40px;">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=facearea&w=180&q=80" alt="Big Bites Team" style="border-radius: 24px; width: 180px; height: 180px; object-fit: cover; box-shadow: 0 4px 16px #A9927D33;">
+      <p>Our friendly staff is always ready to help you. From reservations to special requests, we make sure your visit is perfect.</p>
+    </div>
+  </section>
+  <section class="event-section">
+    <h2>Frequently Asked Questions</h2>
+    <ul style="font-size: 32px; color: #49111C;">
+      <li><strong>What are your opening hours?</strong> We are open daily from 11am to 11pm.</li>
+      <li><strong>Do you offer delivery?</strong> Yes, we offer delivery through major food delivery apps.</li>
+      <li><strong>How can I make a reservation?</strong> Use the contact form above or call us at (123) 456-7890.</li>
+    </ul>
+  </section>
+  <form style="display: flex; flex-direction: column; gap: 60px; width: 90vw; max-width: 1100px;" action="https://api.web3forms.com/submit" method="POST" id="form">
+    <input type="hidden" name="access_key" value="464f9bd7-dd92-48d9-8d2f-ff9ca3090a84">
+    <label style="color: #49111C; font-size: 64px;">Name
+      <input type="text" name="name" required style="width: 100%; padding: 40px; border-radius: 24px; border: 3px solid #A9927D; font-size: 48px; margin-top: 20px;">
+    </label>
+    <label style="color: #49111C; font-size: 64px;">Email
+      <input type="email" name="email" required style="width: 100%; padding: 40px; border-radius: 24px; border: 3px solid #A9927D; font-size: 48px; margin-top: 20px;">
+    </label>
+    <label style="color: #49111C; font-size: 64px;">Message
+      <textarea name="message" required style="width: 100%; padding: 40px; border-radius: 24px; border: 3px solid #A9927D; font-size: 48px; margin-top: 20px; min-height: 320px;"></textarea>
+    </label>
+    <button type="submit" style="background: #5E503F; color: #F2F4F3; font-size: 64px; border-radius: 24px; padding: 36px 100px; border: none; cursor: pointer; letter-spacing: 1px;">Send Message</button>
+  </form>
+  <div style="margin-top: 80px; color: #49111C; font-size: 60px; width: 90vw; max-width: 1100px;">
+    <p><strong>Phone:</strong> (123) 456-7890</p>
+    <p><strong>Email:</strong> info@bigbites.com</p>
+    <p><strong>Address:</strong> 123 Main Street, Food City</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-content">
+    <span style="font-size: 32px; color: #49111C;">&copy; 2026 Big Bites Restaurant. All rights reserved.</span>
+    <span style="font-size: 24px; color: #A9927D; margin-left: 40px;">123 Main Street, Food City | (123) 456-7890 | info@bigbites.com</span>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>
